@@ -105,7 +105,6 @@ No real secrets should be committed to the repository.
 ## Conclusion
 
 This project demonstrates the complete lifecycle of launching an NFT collection, from smart contract development to frontend integration and containerized deployment.
-
 It highlights practical Web3 concepts such as Merkle Tree allowlists, gas-efficient minting, off-chain metadata handling, and Docker-based reproducibility.
 The implementation is suitable for learning, evaluation, and portfolio demonstration.
 
